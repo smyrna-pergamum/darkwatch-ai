@@ -12,7 +12,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 ![Status](https://img.shields.io/badge/status-developer%20preview-orange)
 
-[Quick start](#quick-start) · [Features](#features) · [Threat intelligence](#threat-intelligence-darkwatch) · [AI & local models](#ai--local-models) · [AI analyst](#ai-analyst-agent) · [Learning](#learning-from-feedback) · [Configuration](#configuration) · [Changelog](CHANGELOG.md) · [🇹🇷 Türkçe kılavuz](docs/KULLANIM_TR.md)
+[Website](https://smyrna-pergamum.github.io/darkwatch-ai/) · [Quick start](#quick-start) · [Features](#features) · [Threat intelligence](#threat-intelligence-darkwatch) · [AI & local models](#ai--local-models) · [AI analyst](#ai-analyst-agent) · [Learning](#learning-from-feedback) · [Configuration](#configuration) · [Changelog](CHANGELOG.md) · [🇹🇷 Türkçe kılavuz](docs/KULLANIM_TR.md)
 
 <img src="docs/images/overview.png" alt="DarkWatch AI dashboard" width="900">
 
@@ -51,6 +51,7 @@ when **your** domains, brands, e-mail addresses or other assets show up.
 - [Architecture](#architecture)
 - [Responsible use](#responsible-use)
 - [Development & releases](#development--releases)
+- [Website](#website)
 - [Roadmap](#roadmap)
 
 ## Quick start
@@ -447,6 +448,14 @@ ruff check . && pytest -q
 - Build a bundle for the current OS: `pip install pyinstaller && python packaging/build.py`
 - Pushing a `v*` tag runs [`release.yml`](.github/workflows/release.yml): tests, builds Windows / Linux / macOS
   bundles and publishes a GitHub Release with notes from [`CHANGELOG.md`](CHANGELOG.md).
+
+## Website
+
+The project website lives in [`website/`](website): a static page (HTML, CSS and a dependency-free script, EN/TR)
+deployed to GitHub Pages by [`pages.yml`](.github/workflows/pages.yml) on every push to `main` that touches it.
+Preview it locally with `python -m http.server 8000 --directory website`. Its design is the
+[`hud-radar-console`](https://github.com/smyrna-pergamum/web-design-skills/tree/main/skills/hud-radar-console)
+skill from web-design-skills; keep the two in sync when you change the layout.
 
 ## Roadmap
 
